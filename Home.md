@@ -34,17 +34,13 @@ Step 8: yay you just contributed to the team design of the robot
 
 
 
-
-
-
-
-Steps for Admins in allowing pull requests
+**Steps for Admins in allowing pull requests**
 
 STep 1:go to the pull request tab, next to issues and projects
 
 Step 2: go to the branch and check out the file.  click view raw and download the file.  Look over the file, focusing on changes and stuff
 
-Step 3:At least 2 admins must look at the pull request and approve it (adding reactions thumbs up) before it can be merged only exception is if its justin
+Step 3:*At least 2 admins must look at the pull request and approve it (adding reactions thumbs up) before it can be merged only exception is if its justin*
 
 Step 4:if satisfactory click the big green merge button or add reactions and comments based on mood
 
