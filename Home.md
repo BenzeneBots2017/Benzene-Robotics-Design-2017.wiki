@@ -31,7 +31,15 @@ Step 7: Wait for Admins, me Justin Murali other team leaders etc etc to look ove
 Step 8: yay you just contributed to the team design of the robot
 
 
+
+
+
+
+
+
+
 Steps for Admins in allowing pull requests
+
 STep 1:go to the pull request tab, next to issues and projects
 
 Step 2: go to the branch and check out the file.  click view raw and download the file.  Look over the file, focusing on changes and stuff
