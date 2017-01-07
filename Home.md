@@ -24,7 +24,7 @@ Step 4: When you are done making adding stuff to the cad, create a new branch.  
 
 Step 5: inside the branch delete the file that you had updated and upload your new updated file.  Add any additional parts or assemblies needed.  If you feel uneasy about deleting, just upload the file with a different name.  Actually that would be better for newer members. cool
 
-Step 6: Create a Pull request by clicking the tab and create a new pull request button and selecting your created branch and then selecting the master branch.  By doing this, you are asking the admins to merge your branch with the master branch.  This allows safe collaboration while all the team members work individually.  
+Step 6: Create a Pull request by clicking the tab and create a new pull request button and selecting your created branch and then selecting the master branch.  By doing this, you are asking the admins to merge your branch with the master branch.  This allows safe collaboration while all the team members work individually.  DO't forget to type some stuff out on the pull request about what things you changed in the files.  makes it easier for admins
 
 Step 7: Wait for Admins, me Justin Murali other team leaders etc etc to look over pull request and allow merge
 
