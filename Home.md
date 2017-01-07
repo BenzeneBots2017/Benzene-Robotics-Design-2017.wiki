@@ -1,6 +1,6 @@
 Welcome to the First-Robotics-Design-2017 wiki!
 
-Hi this is Jason Ye, supposedly leader of the Benzene Bots Design team :)
+Hi this is Jason Ye :)
 
 This is how to use github repository for collaboration in this robot
 
@@ -50,3 +50,5 @@ STep 5:If changes are in order, comment things below the pull request
 Step 6:talk to underclassmen discuss how to change 
 
 Step 7: Delete branch after approving it
+
+see page next for schedule and progress
