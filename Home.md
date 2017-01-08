@@ -51,4 +51,9 @@ Step 6:talk to underclassmen discuss how to change
 
 Step 7: Delete branch after approving it
 
+
+Thing for github folders and windows
+
+https://help.github.com/desktop/guides/contributing/
+
 see page next for schedule and progress
